@@ -41,7 +41,7 @@ wandb==0.28.1
 tensorboard>=2.13.0
 
 # Utilities
-tqdm==4.70.0
+tqdm==4.70.2
 requests==2.34.2
 packaging==26.2
 
